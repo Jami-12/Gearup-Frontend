@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="provider" title="Edit gear" description="Update your listing details, price, images, and availability."/>}

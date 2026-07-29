@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="customer" title="My reviews" description="Leave a review from a returned order to help the community."/>}

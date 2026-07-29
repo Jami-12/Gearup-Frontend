@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="admin" title="Categories" description="Create and manage the categories available to every gear listing."/>}

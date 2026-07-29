@@ -1,0 +1,3 @@
+import { api } from "@/services/api";
+import type { ApiResponse, Gear } from "@/types";
+export const gearService = { list: async (params?: Record<string,string | number | boolean | undefined>) => (await api.get<ApiResponse<Gear[]>>("/api/gear", { params })).data, byId: async (id: string) => (await api.get<ApiResponse<Gear>>(`/api/gear/${id}`)).data, create: async (payload: Partial<Gear>) => (await api.post<ApiResponse<Gear>>("/api/provider", payload)).data, update: async (id: string, payload: Partial<Gear>) => (await api.put<ApiResponse<Gear>>(`/api/provider/${id}`, payload)).data, remove: async (id: string) => api.delete(`/api/provider/${id}`) };

@@ -1,0 +1,3 @@
+import { api } from "@/services/api";
+import type { ApiResponse, Gear, Rental, User } from "@/types";
+export const adminService = { users: async () => (await api.get<ApiResponse<User[]>>("/api/admin/users")).data, updateUser: async (id: string, status: string) => (await api.patch<ApiResponse<User>>(`/api/admin/users/${id}`, { status })).data, gear: async () => (await api.get<ApiResponse<Gear[]>>("/api/admin/gear")).data, rentals: async () => (await api.get<ApiResponse<Rental[]>>("/api/admin/rentals")).data, categories: async () => (await api.get<ApiResponse<{ id: string; name: string }[]>>("/api/categories")).data, addCategory: async (name: string) => (await api.post("/api/categories", { name })).data };

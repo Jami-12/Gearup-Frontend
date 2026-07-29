@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="page grid gap-5 md:grid-cols-3">{[1,2,3,4,5,6].map((item) => <div className="h-72 animate-pulse rounded-2xl bg-slate-200 dark:bg-slate-800" key={item} />)}</div>; }

@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="provider" title="Add gear" description="Use a validated inventory form to create a new gear listing."/>}

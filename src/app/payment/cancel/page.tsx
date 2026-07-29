@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PaymentCancel() { return <div className="page max-w-xl text-center"><div className="surface p-10"><h1 className="text-3xl font-black">Payment cancelled</h1><p className="mt-3 text-slate-600">No payment was taken. You can return to your order whenever you are ready.</p><Link className="mt-6 inline-block font-bold text-brand" href="/dashboard/customer/orders">Back to orders →</Link></div></div>; }

@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="customer" title="Profile settings" description="Update your personal details using the protected /api/auth/me endpoint."/>}

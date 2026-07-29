@@ -1,0 +1,1 @@
+export default function ContactPage() { return <div className="page"><h1 className="text-4xl font-black">Contact GearUp</h1><p className="mt-4 text-slate-600">Email support@gearup.example and our team will help you prepare for your next adventure.</p></div>; }

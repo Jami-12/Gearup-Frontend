@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="admin" title="Payments" description="Review payment records and Stripe checkout status."/>}

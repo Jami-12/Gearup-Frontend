@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="admin" title="Manage users" description="Search users, paginate results, and suspend or reactivate accounts."/>}

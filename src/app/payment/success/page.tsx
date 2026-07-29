@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PaymentSuccess() { return <div className="page max-w-xl text-center"><div className="surface p-10"><p className="text-5xl">✓</p><h1 className="mt-4 text-3xl font-black">Payment successful</h1><p className="mt-3 text-slate-600">Your booking is confirmed. We’ve updated your rental status.</p><Link className="mt-6 inline-block font-bold text-brand" href="/dashboard/customer/orders">View my orders →</Link></div></div>; }

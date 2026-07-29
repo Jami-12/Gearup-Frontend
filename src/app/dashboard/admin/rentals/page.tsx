@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="admin" title="Platform rentals" description="Inspect every rental and its live status."/>}

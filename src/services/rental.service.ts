@@ -1,0 +1,3 @@
+import { api } from "@/services/api";
+import type { ApiResponse, Rental } from "@/types";
+export const rentalService = { list: async () => (await api.get<ApiResponse<Rental[]>>("/api/rentals")).data, byId: async (id: string) => (await api.get<ApiResponse<Rental>>(`/api/rentals/${id}`)).data, create: async (payload: { gearId: string; startDate: string; endDate: string }) => (await api.post<ApiResponse<Rental>>("/api/rentals", payload)).data, provider: async () => (await api.get<ApiResponse<Rental[]>>("/api/provider/orders")).data, updateStatus: async (id: string, status: string) => (await api.patch<ApiResponse<Rental>>(`/api/provider/orders/${id}`, { status })).data };

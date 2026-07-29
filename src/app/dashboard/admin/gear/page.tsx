@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="admin" title="Platform gear" description="Inspect all platform gear listings and moderation status."/>}

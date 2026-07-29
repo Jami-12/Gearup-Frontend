@@ -1,0 +1,7 @@
+"use client";
+import { useQuery } from "@tanstack/react-query";
+import { gearService } from "@/services/gear.service";
+import { GearCard } from "@/components/shared/gear-card";
+import { Search } from "lucide-react";
+import { useState } from "react";
+export default function GearPage() { const [query, setQuery] = useState(""); const { data, isLoading, isError } = useQuery({ queryKey: ["gear", query], queryFn: () => gearService.list({ searchTerm: query }) }); const items = data?.data ?? []; return <div className="page"><div className="max-w-2xl"><p className="text-sm font-bold text-brand">EXPLORE THE COLLECTION</p><h1 className="mt-2 text-4xl font-black">Gear for every pursuit</h1></div><div className="surface mt-7 flex items-center gap-3 p-3"><Search className="text-slate-400"/><input aria-label="Search gear" className="w-full bg-transparent p-2 text-sm" placeholder="Search tents, bikes, cameras…" value={query} onChange={(event) => setQuery(event.target.value)} /></div><div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{isLoading && [1,2,3].map((item) => <div className="h-80 animate-pulse rounded-2xl bg-slate-200" key={item} />)}{isError && <p className="col-span-full rounded-xl bg-rose-50 p-5 text-rose-700">Could not load gear. Ensure the backend is running and try again.</p>}{!isLoading && !isError && items.length === 0 && <p className="col-span-full surface p-10 text-center text-slate-600">No gear found. Try changing your search.</p>}{items.map((gear) => <GearCard gear={gear} key={gear.id} />)}</div></div>; }

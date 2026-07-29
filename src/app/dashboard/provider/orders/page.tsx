@@ -1,0 +1,1 @@
+import { SimplePage } from "@/components/dashboard/simple-page"; export default function Page(){return <SimplePage role="provider" title="Incoming orders" description="Confirm, mark picked up, and mark returned through the provider order API."/>}
